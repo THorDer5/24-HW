@@ -1,0 +1,274 @@
+body{
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.nav_h1{
+    font-family: "Raleway";
+    font-size: 26px;
+    font-weight: bold;
+}
+
+
+.navigation{
+    display: flex;
+    font-family: "Roboto";
+    font-size: 14px;
+    font-weight: 400;
+}
+
+#mainsection{
+    background-image: url(Img\ \(12\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    font-family: "Roboto";
+    font-size: 44px;
+    font-weight: 900;
+}
+
+.main_section_button{
+
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: Bold;
+    margin-top: 30px;
+}
+
+.button_wrapper{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.main_section_ul{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.main_li{
+    font-family: "Roboto";
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.h1_photos{
+    font-family: "Roboto";
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.section2_h1{
+    padding-left: 600px;
+    padding-bottom: 50px;
+    font-family: "Roboto";
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.section2_div{
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.footer{
+    font-family: "Roboto";
+    font-size: 14px;
+    font-weight: 400;
+    background-color: rgba(47, 48, 58, 1);
+}
+
+.container{
+    width: 1630px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+
+.ul_navigation{
+    display: flex;
+    justify-content: space-around;
+    width: 1200px;
+    flex-wrap: wrap;
+}
+
+.ul_navigation:nth-child(3){
+    padding-right: 200px;
+}
+
+
+.ourteam{
+    display: flex;
+    width: 1500px;
+    justify-content: space-around;
+    align-items: center;
+    align-content: space-between;
+}
+
+.photos_work{
+    display: flex;
+    width: 1500px;
+    justify-content: space-around;
+}
+
+.h1_photos{
+    padding-left: 600px;
+    padding-bottom: 70px;
+}
+
+
+
+.main_li_details::before{
+    content: "";
+    display: block;
+    width: 200px;
+    height: 200px;
+    background-image: url(pictures.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+}   
+
+.main_li_punctual::before{
+    content: "";
+    display: block;
+    background-image: url(group2.jpg);
+    width: 200px;
+    height: 200px;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+.main_li-planning::before{
+    content: "";
+    display: block;
+    background-image: url(group3.jpg);
+    width: 200px;
+    height: 200px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.main_li-modern::before{
+    content: "";
+    display: block;
+    background-image: url(group4.jpg);
+    width: 200px;
+    height: 200px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.our_team{
+
+
+
+filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+
+
+}
+
+.team_li1,.team_li2,.team_li3,.team_li4{
+    background-image: url(cardbg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    width: 250px;
+    height: 428px;
+}
+
+.svg_icons{
+    width: 24px;
+    height: 24px;
+}
+
+
+.team_li1_icons{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+
+.ul_clients1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 94px;
+}
+
+.h1_clients{
+
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 42px;
+text-align: center;
+letter-spacing: 0.03em;
+
+color: #212121;
+
+
+
+}
+
+.ul_clients_photo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+
+
+}
+
+
+
+.info_studio:hover{
+    color: rgb(5, 184, 238);
+    cursor: pointer;
+}
+
+.phone_number{
+    color: rgba(117, 117, 117, 1);
+}
+
+.info_studio{
+    color:rgba(117, 117, 117, 1);
+}
+
+.phone_number:hover{
+        color: rgb(5, 184, 238);
+    cursor: pointer;
+}
+
+.join_footer{
+
+
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 700;
+font-size: 14px;
+line-height: 16px;
+letter-spacing: 0.03em;
+text-transform: uppercase;
+
+color: #FFFFFF;
+
+
+}
+
+.photos_footer{
+    width: 44px;
+    height: 44px;
+}
