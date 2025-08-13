@@ -232,7 +232,10 @@ color: #212121;
 
 }
 
-
+.main_section_button{
+    color: white;
+    cursor: pointer;
+}
 
 .info_studio:hover{
     color: rgb(5, 184, 238);
@@ -271,4 +274,79 @@ color: #FFFFFF;
 .photos_footer{
     width: 44px;
     height: 44px;
+}
+
+.footer_ul2{
+    display: flex;
+    justify-content: center;
+    margin-left: 100px;
+}
+
+
+.footer_h1{
+    padding-bottom: 20px;
+}
+
+
+.svg_logo_footer{
+    width: 33px;
+    height: 33px;
+}
+
+.footer_logos{
+    display: flex;
+    gap: 10px;
+
+}
+
+.testtt{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+
+.footer-wrapper {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 70px;
+}
+
+.join_footer{
+    margin-bottom: 20px;
+}
+
+
+
+.footer_logos:hover{
+    cursor: pointer;
+}
+
+.svg_icons:hover{
+    cursor: pointer;
+}
+
+.header_nav2:hover{
+   color: rgb(5, 184, 238);
+    cursor: pointer;
+}
+
+
+
+.svg_photo_mobile{
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+
+.info_studio:hover{
+           color: rgb(5, 184, 238);
+    cursor: pointer;
+}
+
+.phone_number:hover{
+      color: rgb(5, 184, 238);
+    cursor: pointer;
 }

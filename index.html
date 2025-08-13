@@ -19,11 +19,19 @@
             <h1 class="nav_h1" style="padding-top: 24px;"> <span style="color: rgb(51, 93, 209);">Web</span>Studio</h1>
             <nav>
                 <ul class="ul_navigation" style="padding-top: 32px;">
-                    <li><a href="#">Студіо</a></li>
-                    <li><a href="#">Портфоліо</a></li>
-                    <li style="padding-right: 200px;"><a href="#">Контакт</a></li>
-                    <li class="info_studio">info@devstudio.com</li>
-                   <li class="phone_number"><p>+38 096 111 11 11</p></li>
+                    <li class="header_nav2">Студіо</li>
+                    <li class="header_nav2">Портфоліо</li>
+                    <li class="header_nav2" style="margin-right: 200px;">Контакт</li>
+                    <li class="info_studio">
+                         <svg class="svg_photo_mobile" width="20" height="32">
+                     <use href="/symbol-defs.svg#icon-smartphone-1"></use>
+                      </svg>
+                        info@devstudio.com</li>
+                   <li class="phone_number">
+                    <svg  class="svg_photo_mobile">
+                        <use href="/symbol-defs.svg#icon-envelope-hover-2-1"></use>
+                    </svg>
+                    +38 096 111 11 11</li>
         </nav>
         </div>
         </div>
@@ -33,7 +41,7 @@
             <div class="container">
                 <h1 class="main_section_h1" style="color: aliceblue;padding-left: 500px;">ЕФЕКТИВНІ РІШЕННЯ ДЛЯ ВАШОГО БІЗНЕСА</h1>
                 <div class="button_wrapper">
-                <button class="main_section_button" style="background-color: rgb(15, 99, 167);height: 50px;width: 216px;">Забрати</button>    
+                <button class="main_section_button" style="background-color: rgba(33, 150, 243, 1);height: 50px;width: 216px;">Замовити послугу</button>    
                 </div>  
             <div>
         </section>
@@ -155,24 +163,49 @@
 
         </section>
     </main>
-    <footer class="footer" style="background-color: rgb(57, 58, 71); padding-top: 60px; padding-bottom: 60px; width: 252;">
-        <div class="container">
-               <ul style="padding-left: 250px;" class="foouter_ul2">
-             <li>
-                <p  class="join_footer">Приєднуйтесь</p>
-            </li>
-        </ul>
-        <h1 class="footer_h1"> <span style="color: rgb(51, 93, 209);">Web</span>Studio</h1>
-        <ul class="footer_ul">
-            <li style="color: rgba(255, 255, 255, 1);padding-bottom: 9px;">м. Київ, пр-т Лесі Українки, 26</li>
-            <li style="padding-bottom: 9px;">
-                info@devstudio.com
-            </li>
-            <li>+38 096 111 11 11</li>
-        </ul>
-
-     
+   <footer class="footer" style="background-color: rgb(57, 58, 71); padding-top: 60px; padding-bottom: 60px;">
+    <div class="container footer-wrapper">
+        
+        <div class="footer-left">
+            <div class="footer_header">
+                <h1 class="footer_h1">
+                    <span style="color: rgb(51, 93, 209);">Web</span>Studio
+                </h1>
+            </div>
+            <ul class="footer_ul">
+                <li style="color: rgba(255, 255, 255, 1); padding-bottom: 9px;">м. Київ, пр-т Лесі Українки, 26</li>
+                <li style="padding-bottom: 9px;">info@devstudio.com</li>
+                <li>+38 096 111 11 11</li>
+            </ul>
         </div>
-    </footer>
+
+        <div class="footer-right">
+            <p class="join_footer">Приєднуйтесь</p>
+            <ul class="footer_logos">
+                <li>
+                    <svg class="svg_logo_footer">
+                        <use href="./symbol-defs.svg#icon-instagram"></use>
+                    </svg>
+                </li>
+                <li>
+                    <svg class="svg_logo_footer">
+                        <use href="./symbol-defs.svg#icon-twitter"></use>
+                    </svg>
+                </li>
+                <li>
+                    <svg class="svg_logo_footer">
+                        <use href="./symbol-defs.svg#icon-facebook"></use>
+                    </svg>
+                </li>
+                <li>
+                    <svg class="svg_logo_footer">
+                        <use href="./symbol-defs.svg#icon-linkedin"></use>
+                    </svg>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</footer>
 </body>
 </html>
